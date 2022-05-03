@@ -51,3 +51,19 @@ As soon as the user clicks the Upload button, the image is sent to the Google Cl
 [[images/1 (30).png]]
 
 [[images/1 (31).png]]
+
+## Another teammate showing the choosing of an image from the application and sharing it on Facebook.
+
+[[images/3/1.png]]
+
+[[images/3/2.png]]
+
+[[images/3/3.png]]
+
+[[images/3/4.png]]
+
+[[images/3/5.png]]
+
+[[images/3/6.png]]
+
+[[images/3/7.png]]
